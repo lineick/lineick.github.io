@@ -181,6 +181,12 @@ defaults:
       # to update the code of all other post links in this project.
       permalink: /posts/:title/
   - scope:
+      path: unlisted
+    values:
+      layout: page
+      sitemap: false
+      robots: noindex
+  - scope:
       path: _drafts
     values:
       comments: false
